@@ -1,0 +1,36 @@
+.outputContainer {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-primary);
+  border-top: 1px solid var(--border);
+}
+
+.outputHeader {
+  padding: 8px 20px;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.outputContent {
+  flex: 1;
+  overflow: auto;
+  padding: 16px 20px;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.9rem;
+}
+
+.outputText {
+  color: var(--text-primary);
+  white-space: pre-wrap;
+}
+
+.errorText {
+  color: var(--error);
+  white-space: pre-wrap;
+}

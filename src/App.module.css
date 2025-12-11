@@ -1,0 +1,46 @@
+.app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.editorPane {
+  flex: 1;
+  min-height: 50%;
+  overflow: hidden;
+}
+
+.outputPane {
+  height: 35%; /* Fixed height for output */
+  min-height: 150px;
+  max-height: 80%;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .main {
+    flex-direction: row;
+  }
+
+  .editorPane {
+    flex: 1;
+    height: 100%;
+  }
+
+  .outputPane {
+    width: 40%;
+    height: 100%;
+    border-top: none;
+    border-left: 1px solid var(--border);
+  }
+}
